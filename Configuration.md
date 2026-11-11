@@ -47,6 +47,14 @@ portalDisabledDimensions = ["the_vault"]
 Default: `false`. Set to `true` to let Immersive Portals recreate a missing Nether or End, as upstream does. Off in
 this fork, because servers that removed the Nether or the End keep it that way.
 
+### `checkForUpdates`
+
+Default: `true`. Once per start, look for a newer release (the mod reads a small file on GitHub). A newer release is
+written to the log; on a dedicated server, operators get a one-line chat notice when they join, and players get one
+when they enter a world, once per game launch. Hover over the line for what changed; click Download for the
+CurseForge page. Vault Hunters packs turn off Forge's own update check (`versionCheck` in `config/fml.toml`), so this
+fork has its own. Set to `false` to turn it off.
+
 ### `enableWarning`
 
 Default: `false`. The "maybe incompatible mod" notices in chat and the log (off: the packs are tested).

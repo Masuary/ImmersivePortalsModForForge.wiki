@@ -31,5 +31,10 @@ This fork does not recreate a missing Nether or End unless `restoreMissingVanill
 **Does it work across a Velocity or BungeeCord network?**
 Only inside one server; portals cannot span servers.
 
+**How do I know there is a new version?**
+The mod checks once per start: a newer release shows up as one chat line when you enter a world (and for operators
+when they join a server), with a Download link. Server owners also find it in the server log. Turn it off with
+`checkForUpdates = false`.
+
 **Where are the settings?**
 `config/imm_ptl_core-common.toml`. See [Configuration](Configuration).
